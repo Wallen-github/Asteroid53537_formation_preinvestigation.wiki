@@ -2,4 +2,4 @@ Welcome to the Asteroid53537_formation_preinvestigation wiki!
 
 ### Version 5
 
-![](http://latex.codecogs.com/gif.latex?\\\tf_{t,d}=1+log(tf_{t,d}\))
+<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" style="border:none;">
