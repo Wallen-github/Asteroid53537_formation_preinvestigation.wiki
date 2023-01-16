@@ -4,7 +4,7 @@ Welcome to the Asteroid53537_formation_preinvestigation wiki!
 
 现在主星自转周期：$P_{r1} = 72.74~hour$
 
-分裂时间区间：307～1467 千年
+分裂时间区间：$307\～1467$ 千年
 
 分裂时主星/轨道频率比：$j = \omega_A/n = 2,3$
 
